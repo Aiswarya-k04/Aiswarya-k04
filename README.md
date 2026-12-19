@@ -1,113 +1,71 @@
-<div align="center">AISWARYA K
+<div align="center">👋 Hi, I'm Aiswarya K!
 
 Computer Science and Engineering Student
 
-"SOFTWARE DEVELOPMENT" · "PYTHON" · "AI / ML"
+💻 Software Development | 🐍 Python | 🤖 AI/ML
 
-Building ideas into practical solutions.
+Building ideas into practical solutions!
 
-"Profile Views" (https://komarev.com/ghpvc/?username=Aiswarya-k04&color=800020&style=flat-square)
+"Profile Views" (https://komarev.com/ghpvc/?username=Aiswarya-k04&color=blueviolet&style=flat-square)
 
 </div>---
 
-01. ABOUT ME
+👩‍💻 About Me
 
 Hello! I'm Aiswarya, a Computer Science and Engineering student passionate about technology and software development.
 
 - 🎓 B.Tech Computer Science and Engineering (2023–2027)
 - 💻 Interested in Python and Software Development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌱 Currently developing TrainingImpact.
-- 🚀 Enjoy building practical projects and learning new technologies.
+- 🌱 Always learning and improving my technical skills.
+- 🚀 Enjoy building practical projects and exploring new technologies.
 
 ---
 
-02. TECH STACK
+🛠️ Tech Stack
 
 Programming Languages
 
-"Python" (https://img.shields.io/badge/Python-800020?style=flat-square&logo=python&logoColor=white)
-"Java" (https://img.shields.io/badge/Java-800020?style=flat-square&logo=openjdk&logoColor=white)
-"C" (https://img.shields.io/badge/C-800020?style=flat-square&logo=c&logoColor=white)
-"C++" (https://img.shields.io/badge/C++-800020?style=flat-square&logo=cplusplus&logoColor=white)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+"C" (https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-Web and Database
+Web Development
 
-"HTML" (https://img.shields.io/badge/HTML-292929?style=flat-square&logo=html5&logoColor=white)
-"CSS" (https://img.shields.io/badge/CSS-292929?style=flat-square&logo=css3&logoColor=white)
-"Flask" (https://img.shields.io/badge/Flask-292929?style=flat-square&logo=flask&logoColor=white)
-"MySQL" (https://img.shields.io/badge/MySQL-292929?style=flat-square&logo=mysql&logoColor=white)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"Flask" (https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-Other Technologies
+Database
 
-Artificial Intelligence · Machine Learning · Blockchain · Data Analytics · GitHub
-
----
-
-03. FEATURED PROJECTS
-
-01 | TrainingImpact
-
-STATUS: IN PROGRESS
-
-An AI-Powered Employee Learning and Training Effectiveness Analytics System.
-
-Currently developing this project.
-
-02 | Hostel Management System
-
-STATUS: COMPLETED
-
-A web-based hostel management application developed using Python, Flask, MySQL, HTML and CSS.
-
-03 | Blockchain Energy Trading
-
-STATUS: FINAL-YEAR PROJECT
-
-Hyperledger-based peer-to-peer energy trading system for electromobility.
+"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
-04. EXPERIENCE
+📂 My Projects
 
-AI and Machine Learning Intern
-
-Acadeno Technologies Pvt. Ltd. | June 2026
-
-Completed a 10-day intensive internship with practical exposure to machine learning concepts and model development.
+- 💼 My Portfolio
+- 🏨 Hostel Management System
 
 ---
 
-05. EDUCATION
+📊 GitHub Statistics
 
-B.Tech – Computer Science and Engineering
+<div align="center">"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Aiswarya-k04&show_icons=true&theme=tokyonight)
 
-College of Engineering, Trikaripur
-
-2023 – 2027
-
----
-
-06. GITHUB ACTIVITY
-
-<div align="center">"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Aiswarya-k04&show_icons=true&theme=dark&bg_color=0D0D0D&title_color=C05A72&icon_color=9B304C&text_color=F5F0EB&hide_border=true)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Aiswarya-k04&layout=compact&theme=dark&bg_color=0D0D0D&title_color=C05A72&text_color=F5F0EB&hide_border=true)
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Aiswarya-k04&layout=compact&theme=tokyonight)
 
 </div>---
 
-07. CONNECT WITH ME
+🌐 Connect With Me
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-800020?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/aiswarya-k-169488394)
-
-""GitHub" (https://img.shields.io/badge/GitHub-292929?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Aiswarya-k04)
-
-""Email" (https://img.shields.io/badge/Email-800020?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:aiswaryaprashanth2004@gmail.com)
+- 💼 LinkedIn: https://linkedin.com/in/aiswarya
 
 ---
 
-<div align="center">THANK YOU FOR VISITING MY PROFILE
+<div align="center">✨ Thanks for visiting my profile! ✨
 
-Learning. Building. Evolving.
+Keep Learning • Keep Building • Keep Growing
 
 </div>
